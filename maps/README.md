@@ -1,0 +1,1 @@
+Miami Erie Young Marines fictional training maps and reusable instructional map illustrations. For educational use only. Not for real-world navigation. Use original map PDFs for scale-dependent practical exercises.
